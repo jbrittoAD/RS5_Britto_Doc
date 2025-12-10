@@ -3,13 +3,13 @@
 ## RS5
 
 ## Tutorials (in Portuguese)
-<a href="docs/RIS5_1.pdf" download=docs/RIS5_1.pdf>
+<a href="DOCS/RIS5_1.pdf" download=DOCS/RIS5_1.pdf>
     <img src="imgs/rs5_1.png" height="100"/>
 </a>
-<a href="docs/RS5_2.pdf" download=docs/RS5_2.pdf>
+<a href="DOCS/RS5_2.pdf" download=DOCS/RS5_2.pdf>
     <img src="imgs/rs5_2.png" height="100"/>
 </a>
-<a href="docs/RS5_3.pdf" download=docs/RS5_3.pdf>
+<a href="DOCS/RS5_3.pdf" download=DOCS/RS5_3.pdf>
     <img src="imgs/rs5_3.png" height="100"/>
 </a>
 
